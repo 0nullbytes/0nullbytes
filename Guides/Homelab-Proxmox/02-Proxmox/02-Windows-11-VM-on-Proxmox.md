@@ -1,4 +1,3 @@
-Reference: https://youtu.be/2zqqzMDorMw?si=In8Nc5YxYgJO8oFX
 
 ## Step 1: Upload Windows 11 and VirtIO ISO to your ProxMox
 Windows installation will require
