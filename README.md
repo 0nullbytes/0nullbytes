@@ -1,17 +1,18 @@
-<h1 align="center">Hi, I'm Mercy Mwikali Kavuku 👋</h1>
+<h1 align="center">Hi, I'm 0nullbytes 👋</h1>
 
 <p align="center">
   <b>Infrastructure &amp; Security Operations Engineer</b> · Nairobi, Kenya 🇰🇪
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mercy-mwikali"><img src="https://img.shields.io/badge/LinkedIn-mercy--mwikali-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:kavukumercy@gmail.com"><img src="https://img.shields.io/badge/Email-kavukumercy%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/mercy-mwikali"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
 ---
 
 ## 🧭 About
+
+I'm **0nullbytes**. This repo holds my notes, written as mini guides from my home lab and day-to-day infrastructure and security work. I'm building on them and enriching them into full mini courses over time.
 
 > Infrastructure is not a back-office function. It is the foundation everything else is built on.
 
@@ -45,5 +46,4 @@ I am invested in the broader African cybersecurity ecosystem. Through initiative
 
 I am open to connecting with infrastructure engineers, security architects, and people building serious technical capability on the continent and beyond.
 
-- **LinkedIn:** [linkedin.com/in/mercy-mwikali](https://www.linkedin.com/in/mercy-mwikali)
-- **Email:** [kavukumercy@gmail.com](mailto:kavukumercy@gmail.com)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/mercy-mwikali)
