@@ -4,10 +4,6 @@
   <b>Infrastructure &amp; Security Operations Engineer</b> · Nairobi, Kenya 🇰🇪
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/mercy-mwikali"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-</p>
-
 ---
 
 ## 🧭 About
@@ -41,9 +37,3 @@ Step-by-step notes from my home lab and infrastructure work live in [**Guides/**
 ## 🤝 Community
 
 I am invested in the broader African cybersecurity ecosystem. Through initiatives such as **SheHacksKE** and related community programmes, I mentor the next generation of cybersecurity professionals and work to expand access to hands-on security skills and infrastructure knowledge across the region.
-
-## 📫 Let's connect
-
-I am open to connecting with infrastructure engineers, security architects, and people building serious technical capability on the continent and beyond.
-
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/mercy-mwikali)
