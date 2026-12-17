@@ -1,5 +1,3 @@
-Good Reference
-https://www.siberoloji.com/how-to-use-auditd-for-auditing-system-activity-on-debian-12/
 
 To enable auditing on Debian, you'll need to ==install the necessary packages, configure the audit daemon, and set up rules==. This involves installing `auditd` and its plugins, then using `auditctl` to manage audit rules. 
 
